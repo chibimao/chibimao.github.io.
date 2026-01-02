@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Love Tunnel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Stars Canvas -->
+    <canvas id="starfield"></canvas>
+
+    <!-- 3D Scene Container -->
+    <div id="scene">
+        <div id="tunnel">
+            <!-- Items will be injected here by JS -->
+        </div>
+    </div>
+
+    <!-- Vignette / Overlay -->
+    <div class="vignette"></div>
+
+    <!-- Back Button Envelope -->
+    <a href="../index.html?skipIntro=true" class="back-envelope">
+        <div class="envelope-body">
+            <div class="envelope-flap"></div>
+            <div class="envelope-content">Back</div>
+        </div>
+    </a>
+
+    <!-- Photo Modal -->
+    <div id="photo-modal" class="photo-modal" aria-hidden="true" role="dialog">
+        <button id="close-modal" class="close-btn" aria-label="Close photo">×</button>
+        <div class="modal-content">
+            <div class="modal-polaroid-container" onclick="this.classList.toggle('flipped')">
+                <div class="modal-polaroid">
+                    <!-- Front Side: Image -->
+                    <div class="modal-polaroid-front">
+                        <div class="modal-polaroid-inner">
+                            <img id="modal-image" src="" alt="Polaroid Memory">
+                        </div>
+                        <div class="flip-hint">Click to flip ↻</div>
+                    </div>
+                    <!-- Back Side: Message -->
+                    <div class="modal-polaroid-back">
+                        <div class="note-content">
+                            <h3 class="note-title">My Thoughts</h3>
+                            <p id="modal-note-text" class="note-text">
+                                No message found for this memory...
+                            </p>
+                            <div class="note-footer" id="modal-date">With love</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

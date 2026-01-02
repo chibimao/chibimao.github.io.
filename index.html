@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy New Year 2026</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Main 3D Book Container -->
+    <div class="scene">
+        <div class="book" id="book">
+            
+            <!-- Inner Spread (Scene 2) - Revealed when opened -->
+            <div class="inner-pages">
+                <div class="page left-page">
+                    <div class="polaroid-container">
+                        <a href="love_tunnel/index.html" class="polaroid-link">
+                            <div class="polaroid">
+                                <div class="photo-placeholder">
+                                    <img src="love_tunnel/img/polaroid.jpg" alt="Us" class="polaroid-img" onerror="if(!this.dataset.retried){this.dataset.retried=1;this.src='love_tunnel/img/polaroid.jpeg'}else if(this.dataset.retried==1){this.dataset.retried=2;this.src='love_tunnel/img/polaroid.png'}else if(this.dataset.retried==2){this.dataset.retried=3;this.src='love_tunnel/img/polaroid.jfif'}else if(this.dataset.retried==3){this.dataset.retried=4;this.src='love_tunnel/img/polaroid.webp'}else{this.style.display='none';this.nextElementSibling.style.display='block'}">
+                                    <!-- Fallback heart icon -->
+                                    <div class="heart-icon" style="display:none;">♥</div>
+                                    
+                                    <!-- Hover Overlay -->
+                                    <div class="hover-overlay">
+                                        <span>View Album</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="page right-page">
+                    <div class="letter-content">
+                        <h2>My Muse</h2>
+                        <p>
+                            Happy new year po, Ten ko! Happy 2026! Thank you for being there and for always being there kahit alam natin madalas tayo nagtatalo or nasosobrahan ako sa pagiging childish. But thank you for staying.
+                        </p>
+                        <p>
+                            I don’t want this to be a sorry letter kasi super dami kong kasalanan or madalas tayo nagtatalo, but I just want to thank you for being the person who’s been there kapag pinanghihinaan ako ng loob, na nagpupush sa’kin na magtiwala ako sa sarili ko. I don’t know how to thank you so much, but I want to write this letter so you can visit it anytime you want to, and this album that holds every moment I cherish in 2025.
+                        </p>
+                        <p>
+                            Sorry if nagiging avoidant ako kapag nafefeel ko na madalas nagiging problem mo ako or naiinis ka sa’kin. But I want to tell you na I will always hold these moments the promises that I keep, and the secrets and memories of you that have been told. I will always hold on to that.
+                        </p>
+                        <p>
+                            Kaya po, Ten ko, I wish this 2026 will be another year for us, another year to make memories with you. I love you po, Ten ko, so much.
+                        </p>
+                        <p class="signature">Loved by Mao ❤️</p>
+                    </div>
+                </div>
+                <!-- Binding shadow -->
+                <div class="spine-shadow"></div>
+            </div>
+
+            <!-- Cover Flaps (Scene 1) - Splits open -->
+            <div class="cover-flap left-flap" id="cover-left">
+                <div class="flap-content" id="flap-content-left">
+                    <canvas id="canvas-left"></canvas>
+                </div>
+                <div class="lighting-layer"></div>
+            </div>
+            <div class="cover-flap right-flap" id="cover-right">
+                <div class="flap-content" id="flap-content-right">
+                    <canvas id="canvas-right"></canvas>
+                </div>
+                <div class="lighting-layer"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Overlay for interaction prompt -->
+    <div class="prompt" id="prompt">Tap to Open</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
